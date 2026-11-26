@@ -1,4 +1,7 @@
 #clase que define un nodo de la lista enlazada
+from typing_extensions import final
+
+
 class nodo:
     def __init__(self, numero):
         #valor que contiene el nodo
@@ -35,4 +38,6 @@ class nodo:
                             mi_lista.insertar_nodo_al_inicio(5)
                             mi_lista.insertar_nodo_al_inicio(4)
                             mi_lista.insertar_nodo_al_inicio(3)
+                            mi_lista.insertar_nodo_al_inicio()
+                            mi_lista.eliminar_nodo_al_final()
                             mi_lista.imprimir_lista()
